@@ -1,0 +1,7 @@
+[component]
+name = "nmap"
+category = "network"
+engine = "network_scanner"
+language = "Rust"
+stability = "stable"
+description = "SigmaOS nmap-inspired network scanning and discovery tool with port scanning and service detection"
