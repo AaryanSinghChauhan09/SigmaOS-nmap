@@ -9,7 +9,7 @@ case "${1:-help}" in
   build)   cargo build ;;
   sync)    git pull && git push ;;
   deps)    cargo tree ;;
-  peers)   echo "SigmaOS-pf-firewall SigmaOS-fail2ban SigmaOS-security-hardening" ;;
+  peers)   echo "SigmaOS-pf-firewall SigmaOS-fail2ban SigmaOS-security-hardening SigmaOS-state-archive" ;;
   link)    echo "https://github.com/AaryanSinghChauhan09/SigmaOS-nmap" ;;
   status)  cargo status 2>/dev/null || echo "buildable" ;;
   check)   cargo clippy && cargo fmt --check ;;
