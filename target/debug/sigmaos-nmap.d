@@ -1,1 +1,0 @@
-/home/aaryansinghchauhan/sigmaos-work/SigmaOS-nmap/target/debug/sigmaos-nmap: /home/aaryansinghchauhan/sigmaos-work/SigmaOS-nmap/src/lib.rs /home/aaryansinghchauhan/sigmaos-work/SigmaOS-nmap/src/main.rs
