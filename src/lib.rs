@@ -168,10 +168,12 @@ impl SigmaOSNmap {
     }
 
     pub fn status_line(&self) -> String {
-        format!("nmap: scan_type={:?}, ports={}, timeout={:?}",
-                self.config.scan_type,
-                self.config.ports.len(),
-                self.config.timeout)
+        format!(
+            "nmap: scan_type={:?}, ports={}, timeout={:?}",
+            self.config.scan_type,
+            self.config.ports.len(),
+            self.config.timeout
+        )
     }
 }
 

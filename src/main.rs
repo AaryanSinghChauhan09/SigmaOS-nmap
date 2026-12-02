@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-nmap CLI
 
-use sigmaos_nmap::{SigmaOSNmap};
+use sigmaos_nmap::SigmaOSNmap;
 use std::env;
 use std::net::Ipv4Addr;
 use std::process::exit;
@@ -39,8 +39,8 @@ fn main() {
                 if rest.is_empty() {
                     return Err("Usage: scan <ip>".into());
                 }
-                let ip: std::net::IpAddr = rest[0].parse()
-                    .map_err(|e| format!("Invalid IP: {}", e))?;
+                let ip: std::net::IpAddr =
+                    rest[0].parse().map_err(|e| format!("Invalid IP: {}", e))?;
 
                 let nmap = SigmaOSNmap::with_default_config();
                 let result = nmap.scan_host(ip).await?;
@@ -67,9 +67,11 @@ fn main() {
                 if rest.len() < 2 {
                     return Err("Usage: scan-range <start-ip> <end-ip>".into());
                 }
-                let start: Ipv4Addr = rest[0].parse()
+                let start: Ipv4Addr = rest[0]
+                    .parse()
                     .map_err(|e| format!("Invalid start IP: {}", e))?;
-                let end: Ipv4Addr = rest[1].parse()
+                let end: Ipv4Addr = rest[1]
+                    .parse()
                     .map_err(|e| format!("Invalid end IP: {}", e))?;
 
                 let nmap = SigmaOSNmap::with_default_config();
@@ -77,7 +79,11 @@ fn main() {
 
                 println!("Scan results for {} - {}:", start, end);
                 for result in results {
-                    println!("  {}: {}", result.ip, if result.is_up { "UP" } else { "DOWN" });
+                    println!(
+                        "  {}: {}",
+                        result.ip,
+                        if result.is_up { "UP" } else { "DOWN" }
+                    );
                     for port in &result.ports {
                         println!("    Port {} ({})", port.port, port.state);
                     }
