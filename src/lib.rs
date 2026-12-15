@@ -259,8 +259,16 @@ mod tests {
 
     #[tokio::test]
     async fn test_localhost_closed_port() {
-        // Port 1 on loopback is refused immediately — deterministic.
-        let nmap = SigmaOSNmap::with_default_config();
+        // Reserve then release an ephemeral port: connects are refused
+        // deterministically regardless of services running on the host.
+        let port = {
+            let listener = std::net::TcpListener::bind((Ipv4Addr::LOCALHOST, 0)).unwrap();
+            listener.local_addr().unwrap().port()
+        };
+        let nmap = SigmaOSNmap::new(ScanConfig {
+            ports: vec![port],
+            ..ScanConfig::default()
+        });
         let host = nmap
             .scan_host(IpAddr::V4(Ipv4Addr::LOCALHOST))
             .await
