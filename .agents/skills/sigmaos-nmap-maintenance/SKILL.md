@@ -1,6 +1,6 @@
 ---
 name: sigmaos-nmap-maintenance
-description: Maintain SigmaOS-nmap (system): SigmaOS nmap-inspired network scanning and discovery tool with port scanning and service detection
+description: "Maintain SigmaOS-nmap (system): SigmaOS nmap-inspired network scanning and discovery tool with port scanning and service detection"
 ---
 
 # SigmaOS-nmap Maintenance & Parity Skill
