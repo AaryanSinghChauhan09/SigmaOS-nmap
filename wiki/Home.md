@@ -4,7 +4,7 @@ SigmaOS nmap-inspired network scanning and discovery tool with port scanning and
 
 ## Overview
 
-`SigmaOS-nmap` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-nmap` — SigmaOS nmap-inspired network scanning and discovery tool with port scanning and service detection. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
