@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-nmap
 - **Description:** SigmaOS nmap-inspired network scanning and discovery tool with port scanning and service detection
-- **Implementation:** Rust crate — 2 source file(s), ~402 LOC
+- **Implementation:** Rust — 2 source file(s), ~402 LOC + 1 shell script(s), ~77 LOC
 - **Language:** Rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
