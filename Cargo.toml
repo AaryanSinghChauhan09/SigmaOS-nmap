@@ -3,7 +3,7 @@ name = "sigmaos-nmap"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS nmap-inspired network scanning and discovery tool"
+description = "SigmaOS nmap-inspired network scanning and discovery tool with port scanning and service detection"
 
 [lib]
 name = "sigmaos_nmap"
