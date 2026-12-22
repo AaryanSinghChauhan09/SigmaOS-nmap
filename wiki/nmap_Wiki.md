@@ -6,7 +6,7 @@ SigmaOS nmap-inspired network scanning and discovery tool with port scanning and
 
 SigmaOS-nmap is a SigmaOS component. **Language:** Rust · **Stability:** stable · **Category:** network
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-nmap`
 
 **Depends on:** (none)
 

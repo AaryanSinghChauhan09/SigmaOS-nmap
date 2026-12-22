@@ -6,5 +6,9 @@ language = "Rust"
 stability = "stable"
 description = "SigmaOS nmap-inspired network scanning and discovery tool with port scanning and service detection"
 
+[contract]
+provides = ["sigmaos-nmap"]
+depends_on = []
+
 [maturity]
 status = "implemented"
