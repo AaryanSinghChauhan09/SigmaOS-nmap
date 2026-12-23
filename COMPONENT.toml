@@ -11,4 +11,4 @@ provides = ["sigmaos-nmap"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
