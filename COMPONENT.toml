@@ -5,6 +5,7 @@ engine = "network_scanner"
 language = "rust"
 stability = "stable"
 description = "SigmaOS nmap-inspired network scanning and discovery tool with port scanning and service detection"
+license = "GPL-3.0-or-later"
 
 [contract]
 provides = ["sigmaos-nmap"]
