@@ -1,5 +1,5 @@
 [component]
-name = "nmap"
+name = "SigmaOS-nmap"
 category = "network"
 engine = "network_scanner"
 language = "rust"
