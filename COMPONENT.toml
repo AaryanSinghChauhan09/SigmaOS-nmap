@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-nmap"
-category = "network"
+category = "Data Tools"
 engine = "network_scanner"
 language = "rust"
 stability = "stable"
